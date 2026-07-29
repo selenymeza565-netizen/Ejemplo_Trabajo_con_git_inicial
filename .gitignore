@@ -1,0 +1,7 @@
+.idea/
+Trabajo_con_git.iml
+out
+*
+!src/
+!src/**
+!.gitignore
